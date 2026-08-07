@@ -102,7 +102,7 @@ print("lasso alpha value",l.mse_path_)
 print("lasso score=",r2_score(y_test,l_predict))
 print(" lasso mean=",mean_absolute_error(y_test,l_predict))
 plt.scatter(l_predict,y_test)
-
+plt.show()
 
 
 
